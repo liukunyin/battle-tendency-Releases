@@ -5,7 +5,7 @@
   "emscripten": "4.0.10",
   "scons": "4.11.1",
   "build_options": "platform=web target=template_release threads=no optimize=speed lto=thin wasm_simd=no",
-  "template_sha256": "ca8e809624baeb4fc2d75fd0822c3f0517ef6c9b35533221cf78c949c944144e",
+  "template_sha256": "a42403df09b8d0b5960f637dc069713defcc596049ac1bba597d0e7adb833312",
   "sources": {
     "battle_motion_batch.cpp": "e68202971202aab1dfa3519d7a271c6a151b5efdb5d5a72cf9059bcb7fcfe992",
     "battle_motion_batch.h": "09e0ed3c5f0ab268486b5848c37a762c9bee8ffd152be7ceb775c46e2f1c3bd3",

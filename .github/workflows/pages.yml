@@ -110,6 +110,14 @@ jobs:
                   part.unlink()
           source.rmdir()
           assert hashlib.sha256(target.read_bytes()).hexdigest() == "da8df1fa0cff16fbb8d72df198de77ae964aff461dccfd32d946b0311e2419d7"
+          source = Path("web/.pck-bt-7e107e6eb14d5b9c83cb")
+          target = Path("web/bt-7e107e6eb14d5b9c83cb.pck")
+          with target.open("wb") as out:
+              for part in sorted(source.glob("*.part")):
+                  out.write(part.read_bytes())
+                  part.unlink()
+          source.rmdir()
+          assert hashlib.sha256(target.read_bytes()).hexdigest() == "f1622b4b916360a1c7b08d35a7075e25a42731bdee30ef487993350de2921121"
           PY
       - uses: actions/upload-pages-artifact@v4
         with:
