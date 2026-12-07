@@ -119,9 +119,24 @@ jobs:
           source.rmdir()
           assert hashlib.sha256(target.read_bytes()).hexdigest() == "f1622b4b916360a1c7b08d35a7075e25a42731bdee30ef487993350de2921121"
           PY
+      - name: Stage current and previous Web resources
+        run: |
+          python3 - <<'PY'
+          import json, shutil
+          from pathlib import Path
+          web = Path("web").resolve()
+          upload = Path("pages-public").resolve()
+          for relative in json.loads((web / ".pages-production-files.json").read_text()):
+              source = (web / relative).resolve()
+              if not source.is_relative_to(web) or not source.is_file():
+                  raise SystemExit(f"Invalid or missing Pages file: {relative}")
+              target = upload / relative
+              target.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copyfile(source, target)
+          PY
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: web
+          path: pages-public
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
