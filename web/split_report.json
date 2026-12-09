@@ -1,8 +1,618 @@
 {
-  "original_bytes": 170457400,
-  "startup_bytes": 95941220,
+  "original_bytes": 168167208,
+  "startup_bytes": 85575468,
   "character_packs": 72,
   "characters": 75,
+  "compacted_textures": [
+    {
+      "asset": "alice_kuonji/moon_oil_cloud.png",
+      "before": [
+        2131,
+        2167
+      ],
+      "after": [
+        755,
+        768
+      ]
+    },
+    {
+      "asset": "alice_kuonji/bridge.png",
+      "before": [
+        1955,
+        832
+      ],
+      "after": [
+        1536,
+        654
+      ]
+    },
+    {
+      "asset": "valentine/d4c_teleport_sheet.png",
+      "before": [
+        2750,
+        1250
+      ],
+      "after": [
+        1056,
+        480
+      ]
+    },
+    {
+      "asset": "tooru/rock_insect.png",
+      "before": [
+        1907,
+        825
+      ],
+      "after": [
+        768,
+        332
+      ]
+    },
+    {
+      "asset": "tooru/ram.png",
+      "before": [
+        1174,
+        536
+      ],
+      "after": [
+        768,
+        351
+      ]
+    },
+    {
+      "asset": "kars/ultraviolet_device.png",
+      "before": [
+        1230,
+        1279
+      ],
+      "after": [
+        492,
+        512
+      ]
+    },
+    {
+      "asset": "kars/ultraviolet_light.png",
+      "before": [
+        2172,
+        724
+      ],
+      "after": [
+        1536,
+        512
+      ]
+    },
+    {
+      "asset": "joseph_part2/vehicle.png",
+      "before": [
+        1024,
+        512
+      ],
+      "after": [
+        768,
+        384
+      ]
+    },
+    {
+      "asset": "joseph_part2/vehicle2.png",
+      "before": [
+        1024,
+        512
+      ],
+      "after": [
+        768,
+        384
+      ]
+    },
+    {
+      "asset": "joseph_part2/shoot.png",
+      "before": [
+        708,
+        658
+      ],
+      "after": [
+        448,
+        416
+      ]
+    },
+    {
+      "asset": "joseph_part2/ballidle.png",
+      "before": [
+        752,
+        453
+      ],
+      "after": [
+        512,
+        308
+      ]
+    },
+    {
+      "asset": "polnareff/idle.png",
+      "before": [
+        700,
+        700
+      ],
+      "after": [
+        500,
+        500
+      ]
+    },
+    {
+      "asset": "gyro/stand.png",
+      "before": [
+        426,
+        674
+      ],
+      "after": [
+        316,
+        500
+      ]
+    },
+    {
+      "asset": "karna/idle_armorless.png",
+      "before": [
+        1316,
+        1195
+      ],
+      "after": [
+        512,
+        465
+      ]
+    },
+    {
+      "asset": "tooru/3.png",
+      "before": [
+        774,
+        564
+      ],
+      "after": [
+        544,
+        396
+      ]
+    },
+    {
+      "asset": "iron_man/attack.png",
+      "before": [
+        600,
+        500
+      ],
+      "after": [
+        544,
+        453
+      ]
+    },
+    {
+      "asset": "iron_man/attack2.png",
+      "before": [
+        861,
+        500
+      ],
+      "after": [
+        600,
+        348
+      ]
+    },
+    {
+      "asset": "gojo/punch_generated_v1.png",
+      "before": [
+        757,
+        500
+      ],
+      "after": [
+        576,
+        380
+      ]
+    },
+    {
+      "asset": "blackmore/shoot.png",
+      "before": [
+        700,
+        500
+      ],
+      "after": [
+        512,
+        366
+      ]
+    },
+    {
+      "asset": "kars/idle2.png",
+      "before": [
+        1092,
+        562
+      ],
+      "after": [
+        672,
+        346
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack/stand_attack_00.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack/stand_attack_01.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack/stand_attack_03.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack/stand_attack_04.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack/stand_attack_05.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack/stand_attack_06.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack/stand_attack_07.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack/stand_attack_08.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack/stand_attack_09.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack/stand_attack_10.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack/stand_attack_11.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack/stand_attack_12.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack_burst/stand_attack_00.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack_burst/stand_attack_01.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack_burst/stand_attack_03.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack_burst/stand_attack_04.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack_burst/stand_attack_05.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack_burst/stand_attack_06.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack_burst/stand_attack_07.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack_burst/stand_attack_08.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack_burst/stand_attack_09.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack_burst/stand_attack_10.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack_burst/stand_attack_11.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "polnareff/stand_attack_burst/stand_attack_12.png",
+      "before": [
+        699,
+        679
+      ],
+      "after": [
+        416,
+        404
+      ]
+    },
+    {
+      "asset": "doppio_diavolo/kc_release/kc_release_00.png",
+      "before": [
+        973,
+        574
+      ],
+      "after": [
+        832,
+        491
+      ]
+    },
+    {
+      "asset": "doppio_diavolo/kc_release/kc_release_01.png",
+      "before": [
+        973,
+        574
+      ],
+      "after": [
+        832,
+        491
+      ]
+    },
+    {
+      "asset": "doppio_diavolo/kc_release/kc_release_03.png",
+      "before": [
+        973,
+        574
+      ],
+      "after": [
+        832,
+        491
+      ]
+    },
+    {
+      "asset": "doppio_diavolo/kc_release/kc_release_05.png",
+      "before": [
+        973,
+        574
+      ],
+      "after": [
+        832,
+        491
+      ]
+    },
+    {
+      "asset": "doppio_diavolo/kc_release/kc_release_07.png",
+      "before": [
+        973,
+        574
+      ],
+      "after": [
+        832,
+        491
+      ]
+    },
+    {
+      "asset": "doppio_diavolo/kc_release/kc_release_09.png",
+      "before": [
+        973,
+        574
+      ],
+      "after": [
+        832,
+        491
+      ]
+    },
+    {
+      "asset": "doppio_diavolo/kc_release/kc_release_10.png",
+      "before": [
+        973,
+        574
+      ],
+      "after": [
+        832,
+        491
+      ]
+    },
+    {
+      "asset": "doppio_diavolo/kc_release/kc_release_11.png",
+      "before": [
+        973,
+        574
+      ],
+      "after": [
+        832,
+        491
+      ]
+    },
+    {
+      "asset": "doppio_diavolo/kc_release/kc_release_12.png",
+      "before": [
+        973,
+        574
+      ],
+      "after": [
+        832,
+        491
+      ]
+    },
+    {
+      "asset": "doppio_diavolo/kc_release/kc_release_13.png",
+      "before": [
+        973,
+        574
+      ],
+      "after": [
+        832,
+        491
+      ]
+    },
+    {
+      "asset": "doppio_diavolo/kc_release/kc_release_14.png",
+      "before": [
+        973,
+        574
+      ],
+      "after": [
+        832,
+        491
+      ]
+    }
+  ],
+  "removed_optional_text_data_bytes": 4797072,
+  "removed_unused_textures": [],
+  "removed_unused_texture_bytes": 0,
   "removed_optional_audio": [],
   "removed_audio_bytes": 0
 }

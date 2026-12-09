@@ -137,6 +137,7 @@ window.battleTendencyCacheReady = Promise.race([
     new Promise(resolve => setTimeout(resolve, 10000)),
 ]);
 
+window.battleTendencyBattleCueAssets = {"index.battle-start.mp3": "bt-audio-17d87099807fc045.mp3", "index.battle-end.mp3": "bt-audio-145b24de34748fca.mp3"};
 // Mobile text and number fields for Godot Web. Shared by main Web and Toy.
 // A real DOM input receives the tap itself, so mobile browsers open the keyboard;
 // Godot only reports the field layout and receives the typed value.
@@ -433,11 +434,11 @@ const BT_WEB_RESOURCE_BYTES_TEXT = {"zh": "{loaded} MB / {total} MB", "en": "{lo
 window.battleTendencyLoadStageText = {"zh": {"download": "下载／读取缓存", "prepare": "资源解包／初始化中，请稍等", "unpack": "资源解包", "waiting": "正在等待下一段资源数据…"}, "en": {"download": "Downloading / reading cache", "prepare": "Unpacking resources / initializing. Please wait", "unpack": "Unpacking resources", "waiting": "Waiting for more resource data…"}}[/^zh/i.test(navigator.language || '') ? 'zh' : 'en'];
 
 </script>
-		<script src="bt-7e107e6eb14d5b9c83cb.js"></script>
+		<script src="bt-085197ae6660fcbf3054.js"></script>
 		<script>
 (async () => {
 await window.battleTendencyCacheReady;
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"bt-7e107e6eb14d5b9c83cb","experimentalVK":true,"fileSizes":{"bt-7e107e6eb14d5b9c83cb.pck":95941220,"bt-7e107e6eb14d5b9c83cb.wasm":52169005,"index.js":313144,"index.audio.worklet.js":7298,"index.audio.position.worklet.js":2973},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"bt-085197ae6660fcbf3054","experimentalVK":true,"fileSizes":{"bt-085197ae6660fcbf3054.pck":85575468,"bt-085197ae6660fcbf3054.wasm":37700666},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
