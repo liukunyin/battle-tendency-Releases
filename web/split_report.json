@@ -1,8 +1,8 @@
 {
-  "original_bytes": 168167208,
-  "startup_bytes": 85575468,
-  "character_packs": 72,
-  "characters": 75,
+  "original_bytes": 171237984,
+  "startup_bytes": 87892732,
+  "character_packs": 76,
+  "characters": 79,
   "compacted_textures": [
     {
       "asset": "alice_kuonji/moon_oil_cloud.png",
