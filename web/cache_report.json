@@ -1,11 +1,11 @@
 {
-  "version": "87738aba32f14ad05755",
+  "version": "d2e0022ad87b70cce0c0",
   "startup": [
-    "bt-3af8ca518666a18cfa93.audio.position.worklet.js",
-    "bt-3af8ca518666a18cfa93.audio.worklet.js",
-    "bt-3af8ca518666a18cfa93.js",
-    "bt-3af8ca518666a18cfa93.pck",
-    "bt-3af8ca518666a18cfa93.wasm",
+    "bt-795c91db0ab9a25d1a98.audio.position.worklet.js",
+    "bt-795c91db0ab9a25d1a98.audio.worklet.js",
+    "bt-795c91db0ab9a25d1a98.js",
+    "bt-795c91db0ab9a25d1a98.pck",
+    "bt-795c91db0ab9a25d1a98.wasm",
     "bt-audio-145b24de34748fca.mp3",
     "bt-audio-17d87099807fc045.mp3",
     "index.apple-touch-icon.png",
@@ -92,9 +92,9 @@
     "packs/westwood-d67fc36570c70197.pck"
   ],
   "shell": [
-    "bt-3af8ca518666a18cfa93.audio.position.worklet.js",
-    "bt-3af8ca518666a18cfa93.audio.worklet.js",
-    "bt-3af8ca518666a18cfa93.js",
+    "bt-795c91db0ab9a25d1a98.audio.position.worklet.js",
+    "bt-795c91db0ab9a25d1a98.audio.worklet.js",
+    "bt-795c91db0ab9a25d1a98.js",
     "bt-audio-145b24de34748fca.mp3",
     "bt-audio-17d87099807fc045.mp3",
     "index.apple-touch-icon.png",
