@@ -8,7 +8,7 @@
 
 挑选你喜欢的角色，让他们在同一座擂台上交手。观看自动对战、安排队伍和连战，或在「碰撞时机」模式中亲自决定角色的反弹方向。
 
-当前版本 **0.5**，共 **70 名角色**，包含《JOJO的奇妙冒险》《咒术回战》《Fate/Grand Order》《超时空辉夜姬！》等作品中的角色。
+当前版本 **0.5**，共 **84 名角色**，包含《JOJO的奇妙冒险》《咒术回战》《Fate/Grand Order》《超时空辉夜姬！》等作品中的角色。
 
 ### 玩法
 
@@ -45,7 +45,7 @@ Android 更新时请直接覆盖安装，保留原有历史记录。网页版更
 
 Choose your favorite fighters and bring them into the same arena. Watch automatic battles, build teams and gauntlets, or steer your fighter's rebounds yourself in **Bounce Timing** mode.
 
-Version **0.5** features **70 fighters**, including characters from *JoJo's Bizarre Adventure*, *Jujutsu Kaisen*, *Fate/Grand Order*, *Cosmic Princess Kaguya!*, and other series.
+Version **0.5** features **84 fighters**, including characters from *JoJo's Bizarre Adventure*, *Jujutsu Kaisen*, *Fate/Grand Order*, *Cosmic Princess Kaguya!*, and other series.
 
 ### Game modes
 
