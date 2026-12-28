@@ -6,7 +6,7 @@
 
 ## 游戏截图 / Screenshots
 
-[![承太郎 vs DIO / Jotaro vs DIO](screenshots/v0.5/battle.jpg)](screenshots/v0.5/battle.jpg)
+[![承太郎 vs DIO / Jotaro vs DIO](https://raw.githubusercontent.com/liukunyin/battle-tendency-Releases/5d543a1e3d6a0de39b9d46bbc86eaf99a13f02bf/screenshots/v0.5/battle.jpg)](https://raw.githubusercontent.com/liukunyin/battle-tendency-Releases/5d543a1e3d6a0de39b9d46bbc86eaf99a13f02bf/screenshots/v0.5/battle.jpg)
 
 | 角色卡池 / Fighters | 技能卡池 / Skills | 无尽之塔 / Endless Tower |
 | :---: | :---: | :---: |
