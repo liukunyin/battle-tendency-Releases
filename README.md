@@ -6,7 +6,7 @@
 
 ## 游戏截图 / Screenshots
 
-[![训练对战 / Training battle](screenshots/v0.5/battle.jpg)](screenshots/v0.5/battle.jpg)
+[![承太郎 vs DIO / Jotaro vs DIO](screenshots/v0.5/battle.jpg)](screenshots/v0.5/battle.jpg)
 
 | 角色卡池 / Fighters | 技能卡池 / Skills | 无尽之塔 / Endless Tower |
 | :---: | :---: | :---: |
