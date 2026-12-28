@@ -158,6 +158,14 @@ jobs:
                   part.unlink()
           source.rmdir()
           assert hashlib.sha256(target.read_bytes()).hexdigest() == "b4c52cfa0114c00f09e640ad6593165e71565e082e4db138e510d4230fc83308"
+          source = Path("web/.pck-bt-dbc5647156d8bf5cfab0")
+          target = Path("web/bt-dbc5647156d8bf5cfab0.pck")
+          with target.open("wb") as out:
+              for part in sorted(source.glob("*.part")):
+                  out.write(part.read_bytes())
+                  part.unlink()
+          source.rmdir()
+          assert hashlib.sha256(target.read_bytes()).hexdigest() == "202502ae5df799010eade6f07eaa0570bb9496aa01f331a7c7696618e66e4153"
           PY
       - name: Stage current and previous Web resources
         run: |
