@@ -4,6 +4,14 @@
 
 [在线试玩 / Play online](https://liukunyin.github.io/battle-tendency-Releases/) · [下载最新版 / Download](https://github.com/liukunyin/battle-tendency-Releases/releases/latest) · [版本记录 / Changelog](https://github.com/liukunyin/battle-tendency-Releases/releases) · [B站 Toy 试玩版 / Bilibili Toy demo](https://www.bilibili.com/toy/battle-tendency/index.html)
 
+## 游戏截图 / Screenshots
+
+[![训练对战 / Training battle](screenshots/v0.5/battle.jpg)](screenshots/v0.5/battle.jpg)
+
+| 角色卡池 / Fighters | 技能卡池 / Skills | 无尽之塔 / Endless Tower |
+| :---: | :---: | :---: |
+| [![Fighters](screenshots/v0.5/fighters.jpg)](screenshots/v0.5/fighters.jpg) | [![Skills](screenshots/v0.5/skills.jpg)](screenshots/v0.5/skills.jpg) | [![Tower](screenshots/v0.5/tower.jpg)](screenshots/v0.5/tower.jpg) |
+
 ## 中文
 
 挑选你喜欢的角色，让他们在同一座擂台上交手。观看自动对战、安排队伍和连战，或在「碰撞时机」模式中亲自决定角色的反弹方向。
